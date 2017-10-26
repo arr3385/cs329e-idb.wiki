@@ -11,7 +11,7 @@ This application is currently being hosted on GCP with the url https://cs329-184
 
 ## How this application was deployed:
 Once the application was successfully built locally, the first step was to create a project on GCP. To make sure our application was ready for deployment we created a .yaml and requirements.txt file which will be used by GCP App Engine to deploy later on. We then installed Google's free flexible environment SDK (additional information and the installer can be found at https://cloud.google.com/sdk/docs/). Next we launched the SDK and created a new directory to store a copy of the application. We than navigated into this new directory and cloned our github repo. Using the command 
->pip install -r requirements.txt<
+>pip install -r requirements.txt>
 all dependencies were then added to the directory. The final step was to then to deploy using the command 
 >gcloud app deploy
 
