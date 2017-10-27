@@ -19,7 +19,7 @@ The project was a static website so it involves rendering html files. All browse
 ### CSS
 
 ### [Material Design Lite](https://getmdl.io/)
-As an alternative to Bootstrap, we decided to follow Material Design philosophy and incorporate google's Material Design Lite stylesheets and links in our pages. There was a particular problem that we encountered dealing with producing a responsive web design. Because we used only the desktop grid layout and did not include phone or tablet layouts
+As an alternative to Bootstrap, we decided to follow Material Design philosophy and incorporate google's Material Design Lite stylesheets and links in our pages. There was a particular problem that we encountered dealing with producing a responsive web design. We used only the desktop grid layout and did not include phone or tablet layouts, so the website has only been optimized for desktop view. Because it wasn't a responsive web design, it is only optimal at the parameters of the machine in which the html files were developed. The optimal view for the website is 1920x1080 resolution at 16:9 aspect ratio. The zoom of the browser should also be left at 100%
 
 
 ## Back End
