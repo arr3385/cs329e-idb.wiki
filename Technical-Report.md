@@ -13,7 +13,7 @@ Initially, we decided to hardcode the data into the html files. We realized that
 The front end presentation layer of the website was designed and implemented using Material Design Lite. We tried our best to follow the Material Design philosophy and guidelines. The site is not responsive to various layouts and aspect ratios so it will not be compatible with mobile and tablet browser clients. Currently, the website is only optimized for desktop browsers. It is most optimal at 1920x1080 resolution with an aspect ratio of 16:9. 
 ## Front End
 
-###HTML
+### HTML
 
 
 ## Back End
