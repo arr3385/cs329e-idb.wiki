@@ -46,3 +46,13 @@ https://cloud.google.com/appengine/docs/flexible/python/testing-and-deploying-yo
 ## Pictures and Diagrams of brainstorming and progression
 ![Diagramming](https://github.com/arr3385/cs329e-idb/blob/master/documentation/IMG_1530.JPG)
 ![Data relations](https://github.com/arr3385/cs329e-idb/blob/master/documentation/IMG_1529.JPG)
+
+## Initial Home and Models view
+![Models](https://github.com/arr3385/cs329e-idb/blob/master/documentation/Models.PNG)
+![Home](https://github.com/arr3385/cs329e-idb/blob/master/documentation/home.PNG)
+
+## Initial Stats page
+![Initial Stats Page](https://github.com/arr3385/cs329e-idb/blob/master/documentation/Stats%20page.PNG)
+
+## Final Stats page style
+![Final Stats style](https://github.com/arr3385/cs329e-idb/blob/master/documentation/stats.PNG)
