@@ -31,10 +31,10 @@ The front end presentation layer of the website was designed and implemented usi
 
 This application is currently being hosted on GCP with the url http://canja.fun
 
-Other links: 
-canja.fun
-www.canja.fun
-https://cs329-184115.appspot.com/
+### Other links: 
+#### canja.fun
+#### www.canja.fun
+#### https://cs329-184115.appspot.com/
 
 ## How this application was deployed:
 Once the application was successfully built locally, the first step was to create a project on GCP. To make sure our application was ready for deployment we created app.yaml and requirements.txt file which will be used by GCP App Engine to deploy later on. We then installed Google's free flexible environment SDK (additional information and the installer can be found at https://cloud.google.com/sdk/docs/). Next we launched the SDK and created a new directory to store a copy of the application. We than navigated into this new directory and cloned our github repo. Using the command 
