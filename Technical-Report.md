@@ -11,6 +11,9 @@ The server side code was written in Python using a microframework, Flask. Becaus
 Initially, we decided to hardcode the data into the html files. We realized that there were several universal layout elements that were being shared in the pages. After deciding to cut down on the amount of html files, we moved towards integrating with the jinja template engine as a solution.
 
 The front end presentation layer of the website was designed and implemented using Material Design Lite. We tried our best to follow the Material Design philosophy and guidelines. The site is not responsive to various layouts and aspect ratios so it will not be compatible with mobile and tablet browser clients. Currently, the website is only optimized for desktop browsers. It is most optimal at 1920x1080 resolution with an aspect ratio of 16:9. 
+## Front End
+
+###HTML
 
 
 ## Back End
@@ -22,6 +25,8 @@ The front end presentation layer of the website was designed and implemented usi
 ### [Jinja2](http://jinja.pocoo.org/docs/2.9/)
 
 ### [Coverage](https://coverage.readthedocs.io/en/coverage-4.4.1/)
+
+### [Gunicorn](http://gunicorn.org/)
 
 # Hosting
 
