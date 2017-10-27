@@ -38,7 +38,7 @@ Jinja2 is a Python template engine that is used to create HTML and returned to a
 
 ### [Coverage](https://coverage.readthedocs.io/en/coverage-4.4.1/)
 
-
+Coverage is a python package that simplifies unit test coverage. Although unit tests were not required for the assignment, it is good practice to write tests for any deployed code. To test our application the Canja team used the unittest package. We wrote tests for all the url routing functions and achieved a coverage score of 96%.
 
 # Hosting
 
