@@ -14,8 +14,12 @@ The front end presentation layer of the website was designed and implemented usi
 ## Front End
 
 ### HTML
+The project was a static website so it involves rendering html files. All browsers currently use the latest iteration of HTML5.
+
 ### CSS
+
 ### [Material Design Lite](https://getmdl.io/)
+As an alternative to Bootstrap, we decided to follow Material Design philosophy and incorporate google's Material Design Lite stylesheets and links in our pages. There was a particular problem that we encountered dealing with producing a responsive web design. Because we used only the desktop grid layout and did not include phone or tablet layouts
 
 
 ## Back End
