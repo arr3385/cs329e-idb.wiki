@@ -8,8 +8,7 @@ The objective of this project is to design and implement a static website that d
 
 # Back End
 
-
-## Virtualenv
+## [Virtual Environment](https://docs.python.org/3.5/tutorial/venv.html)
 
 ## Flask
 
