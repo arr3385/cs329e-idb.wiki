@@ -25,6 +25,9 @@ As an alternative to Bootstrap, we decided to follow Material Design philosophy 
 ## Back End
 
 ### [Virtual Environment](https://docs.python.org/3.5/tutorial/venv.html)
+
+The application has many backend components that work together to abstract away the boiler plate code. It is important to keep these dependencies from getting confused with previous versions of python and other versions of software so isolating the application from the system environment is important. To do this we used the python package called Virtualenv and created an environment with its own copy of the Python interpreter and site-package directory. Dependencies were then installed with the pip command and stored in the isolated site-package directory and saved into a requirements.txt.
+
 ### [Flask](http://flask.pocoo.org/docs/0.12/)
 ### [Jinja2](http://jinja.pocoo.org/docs/2.9/)
 ### [Coverage](https://coverage.readthedocs.io/en/coverage-4.4.1/)
