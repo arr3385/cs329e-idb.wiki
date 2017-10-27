@@ -6,6 +6,13 @@ The objective of this project is to design and implement a static website that d
 
 # Tools
 
+The server side code was written in Python using a microframework, Flask. Because the nature of the website is static, the core of the project deals with rendering the html pages. There will not be a back end database. Without a database to store and relate the data, everything was hardcoded. 
+
+Initially, we decided to hardcode the data into the html files. We realized that there were several universal layout elements that were being shared in the pages. After deciding to cut down on the amount of html files, we moved towards integrating with the jinja template engine as a solution.
+
+
+
+
 # Back End
 
 ## [Virtual Environment](https://docs.python.org/3.5/tutorial/venv.html)
