@@ -14,20 +14,15 @@ The front end presentation layer of the website was designed and implemented usi
 ## Front End
 
 ### HTML
-
 ### CSS
 
 
 ## Back End
 
 ### [Virtual Environment](https://docs.python.org/3.5/tutorial/venv.html)
-
 ### [Flask](http://flask.pocoo.org/docs/0.12/)
-
 ### [Jinja2](http://jinja.pocoo.org/docs/2.9/)
-
 ### [Coverage](https://coverage.readthedocs.io/en/coverage-4.4.1/)
-
 ### [Gunicorn](http://gunicorn.org/)
 
 # Hosting
