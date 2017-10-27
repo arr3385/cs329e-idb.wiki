@@ -42,3 +42,7 @@ https://cloud.google.com/appengine/docs/flexible/python/testing-and-deploying-yo
 
 
 # Other
+
+## Pictures and Diagrams to show brainstorming and progression
+![Diagramming](https://github.com/arr3385/cs329e-idb/blob/master/documentation/IMG_1530.JPG)
+![Data relations](https://github.com/arr3385/cs329e-idb/blob/master/documentation/IMG_1529.JPG)
