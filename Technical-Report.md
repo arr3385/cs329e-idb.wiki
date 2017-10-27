@@ -48,7 +48,8 @@ all dependencies were then added to the directory. The final step was to then to
 These instructions can be found in greater detail via Google's guided tutorial:
 https://cloud.google.com/appengine/docs/flexible/python/testing-and-deploying-your-app
 
-Domain name was purchased through https://namecheap.com 
+Domain name was purchased through https://namecheap.com .
+
 [click here](https://github.com/pikachuchu/cs373-idb/wiki/Custom-Domain-with-Namecheap) for instructions on how to point an AppEngine application to a custom domain from Namecheap.
 
 # Other
