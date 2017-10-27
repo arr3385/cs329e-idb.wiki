@@ -32,7 +32,6 @@ The front end presentation layer of the website was designed and implemented usi
 This application is currently being hosted on GCP with the url http://canja.fun
 
 ### Other links: 
-#### canja.fun
 #### www.canja.fun
 #### https://cs329-184115.appspot.com/
 
