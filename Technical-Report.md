@@ -19,7 +19,7 @@ The front end presentation layer of the website was designed and implemented usi
 
 ### [Flask](http://flask.pocoo.org/docs/0.12/)
 
-#### [Jinja2](http://jinja.pocoo.org/docs/2.9/)
+### [Jinja2](http://jinja.pocoo.org/docs/2.9/)
 
 ### [Coverage](https://coverage.readthedocs.io/en/coverage-4.4.1/)
 
