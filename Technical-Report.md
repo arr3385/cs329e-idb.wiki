@@ -6,6 +6,17 @@ The objective of this project is to design and implement a static website that d
 
 # Tools
 
+# Back End
+
+
+## Virtualenv
+
+## Flask
+
+### Jinja2
+
+## Coverage
+
 # Hosting
 
 This application is currently being hosted on GCP with the url https://cs329-184115.appspot.com/
