@@ -29,9 +29,15 @@ As an alternative to Bootstrap, we decided to follow Material Design philosophy 
 The application has many backend components that work together to abstract away the boiler plate code. It is important to keep these dependencies from getting confused with previous versions of python and other versions of software so isolating the application from the system environment is important. To do this we used the python package called Virtualenv and created an environment with its own copy of the Python interpreter and site-package directory. Dependencies were then installed with the pip command and stored in the isolated site-package directory and saved into a requirements.txt.
 
 ### [Flask](http://flask.pocoo.org/docs/0.12/)
+
+Flask is a python web framework that has very little boilerplate code. It’s “Hello, World” program is only 7 lines long. It has a great extending philosophy behind it as it learned from the mistakes of other python web frameworks. The Canja team used flask to route URLs to the proper business logic of the application, in this case returning rendered HTML templates. 
+
 ### [Jinja2](http://jinja.pocoo.org/docs/2.9/)
+
+Jinja2 is a Python template engine that is used to create HTML and returned to a user through an HTTP response. Jinja’s usefulness comes from its template tag system, which cuts down on boiler plate HTML code and allows for inheritance from similar HTML files. The Canja team used Jinja to form an HTML hierarchy of views that inherit from parent HTML files to cut down on repetitive code. In our specific use case, instead of having 3 HTML files for the authors we only needed 1 base author HTML file. 
+
 ### [Coverage](https://coverage.readthedocs.io/en/coverage-4.4.1/)
-### [Gunicorn](http://gunicorn.org/)
+
 
 
 # Hosting
@@ -55,7 +61,7 @@ Domain name was purchased through https://namecheap.com .
 
 [click here](https://github.com/pikachuchu/cs373-idb/wiki/Custom-Domain-with-Namecheap) for instructions on how to point an AppEngine application to a custom domain from Namecheap.
 
-# Other
+# Appendix
 
 ## Pictures and Diagrams of brainstorming and progression
 ![Diagramming](https://github.com/arr3385/cs329e-idb/blob/master/documentation/IMG_1530.JPG)
