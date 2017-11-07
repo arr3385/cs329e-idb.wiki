@@ -42,6 +42,14 @@ Jinja2 is a Python template engine that is used to create HTML and returned to a
 
 Coverage is a python package that simplifies unit test coverage. Although unit tests were not required for the assignment, it is good practice to write tests for any deployed code. To test our application the Canja team used the unittest package. We wrote tests for all the url routing functions and achieved a coverage score of 96%.
 
+### [SQLAlchemy](https://www.sqlalchemy.org/)
+
+SQLAlchemy is Pythons SQL toolkit that gives developers the power and flexibility of SQL 
+
+### [PostgresSQL](https://www.postgresql.org/)
+
+PostgresSQL is an open source database.
+
 # Hosting
 
 This application is currently being hosted on GCP @ https://canja.fun
@@ -66,8 +74,13 @@ Domain name was purchased through https://namecheap.com .
 # Appendix
 
 ## Pictures and Diagrams of brainstorming and progression
+
+### Phase 1
 ![Diagramming](https://github.com/arr3385/cs329e-idb/blob/master/documentation/IMG_1530.JPG)
 ![Data relations](https://github.com/arr3385/cs329e-idb/blob/master/documentation/IMG_1529.JPG)
+
+### Phase 2
+
 
 ## Initial Home and Models view
 ![Models](https://github.com/arr3385/cs329e-idb/blob/master/documentation/Models.PNG)
