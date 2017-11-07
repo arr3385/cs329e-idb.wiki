@@ -93,6 +93,9 @@ Select create and wait a few minutes for the instance to fire up
 
 ### Connecting the application to your GCP PostgresSQL database
 
+https://cloud.google.com/appengine/docs/flexible/python/using-cloud-sql-postgres
+
+
 # Appendix
 
 ## Pictures and Diagrams of brainstorming and progression
