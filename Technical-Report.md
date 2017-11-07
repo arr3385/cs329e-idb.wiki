@@ -80,10 +80,15 @@ Domain name was purchased through https://namecheap.com .
 Now that the application is deployed we needed to create a database. We chose to use a PostgreSQL 9.6 managed database hosted by Google Cloud Platform. 
 
 ### Steps to create a GCP SQL Database Instance:
+
 Open https://console.cloud.google.com/ and make sure you are in the correct project
+
 Go to products and services (hamburger button in the top left) and select SQL under the storage tab
+
 Select create instance>PostgresSQL beta>next
+
 Now designate an instance id and password for your database and change the zone if desired
+
 Select create and wait a few minutes for the instance to fire up
 
 ### Connecting the application to your GCP PostgresSQL database
