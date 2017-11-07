@@ -53,7 +53,7 @@ It provides a full suite of well known enterprise-level persistence patterns, de
 
 ### [PostgresSQL](https://www.postgresql.org/)
 
-PostgresSQL is an open source database.
+PostgresSQL is an open source object-related database management system.
 
 # Hosting
 
