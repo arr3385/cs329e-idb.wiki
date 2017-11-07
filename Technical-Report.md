@@ -44,7 +44,12 @@ Coverage is a python package that simplifies unit test coverage. Although unit t
 
 ### [SQLAlchemy](https://www.sqlalchemy.org/)
 
-SQLAlchemy is Pythons SQL toolkit that gives developers the power and flexibility of SQL 
+The Python SQL Toolkit and Object Relational Mapper
+
+SQLAlchemy is the Python SQL toolkit and Object Relational Mapper that gives application developers the full power and flexibility of SQL.
+
+It provides a full suite of well known enterprise-level persistence patterns, designed for efficient and high-performing database access, adapted into a simple and Pythonic domain language.
+(SQLAlchemy documentation)
 
 ### [PostgresSQL](https://www.postgresql.org/)
 
