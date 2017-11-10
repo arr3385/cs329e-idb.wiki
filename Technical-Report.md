@@ -114,7 +114,7 @@ Navigate to authorizations and create a new firewall rule: Authorizations> +Add 
 Now to change the app.yaml file:
 Open up the app.yaml file and copy this code:
 
-`env_variables:
+` env_variables:
 
     # Replace user, password, database, and instance connection name with the values obtained
 
@@ -126,9 +126,9 @@ Open up the app.yaml file and copy this code:
 
 beta_settings:
 
-    cloud_sql_instances: cs329-184115:us-central1:idbcs329e`
+    cloud_sql_instances: cs329-184115:us-central1:idbcs329e
 
-https://cloud.google.com/appengine/docs/flexible/python/using-cloud-sql-postgres
+https://cloud.google.com/appengine/docs/flexible/python/using-cloud-sql-postgres `
 
 
 # Appendix
