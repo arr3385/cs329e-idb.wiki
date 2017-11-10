@@ -6,12 +6,14 @@ The objective of the first phase of the project was to design and implement a st
 
 The objective of the second phase is to create a set of models using SQLAlchemy to represent our data list of corresponding books, authors, and publishers, and that corresponds to the API of the data. We replaced the static HTML pages from the previous phase of the project with dynamic HTML pages generated using data from a database.
 
-#Design
+# Design
 
-###Data Source 
+### Data Source 
+
 For the entirety of this project, we'll  be using the json file of books, corresponding authors and publishers. This file has a total of 152 books, with some books having more than one author or using different publishers across a series.
 
-###Database Model
+### Database Model
+
 
 
 # Tools
