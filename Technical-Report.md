@@ -59,7 +59,7 @@ It provides a full suite of well known enterprise-level persistence patterns, de
 
 ### [PostgresSQL](https://www.postgresql.org/)
 
-PostgresSQL is an open source object-related database management system. For instructions on how to install PostgresSQL on your local machine view this guide: 
+PostgresSQL is an open source object-related database management system. Once installed you will be able to locally host your database. For instructions on how to install PostgresSQL and create/host a database on your local machine see the guide below:
 
 http://www.cs.utexas.edu/~fares/cs329ef17/CS%20373_files/tutorials/tutorial_install_postgres.pdf
 
