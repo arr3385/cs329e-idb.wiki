@@ -1,2 +1,2 @@
-#Phase 2 Introduction:
+# Phase 2 Introduction:
 The objective of the second phase is to build off of phase one by creating a set of models using SQLAlchemy to represent our data list of corresponding books, authors, and publishers, and that corresponds to the API of the data. We replaced the static HTML pages from the previous phase of the project with dynamic HTML pages generated using data from a database which is hosted through Google Cloud Platform.
