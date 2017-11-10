@@ -113,6 +113,7 @@ Navigate to authorizations and create a new firewall rule: Authorizations> +Add 
 
 Now to change the app.yaml file:
 Open up the app.yaml file and copy this code:
+
 `env_variables:
     # Replace user, password, database, and instance connection name with the values obtained
     # when configuring your Cloud SQL instance.
