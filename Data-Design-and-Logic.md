@@ -16,3 +16,8 @@ The SQL statements that were run to allow to make better insights and observatio
 ![UTF8_encoding issue](https://github.com/arr3385/cs329e-idb/blob/project3start/documentation/Pasted%20image%20at%202017_11_08%2004_33%20PM.png)
 
 As you can see from above, there are some special characters that were involved. When working on a windows system, the default encoding for postgres was set to 'WIN1532'. To address this issue when testing locally, we were required to change the client encoding via #set client_encoding = 'UTF8';.
+
+![Distinct entries](https://github.com/arr3385/cs329e-idb/blob/project3start/documentation/Pasted%20image%20at%202017_11_08%2005_54%20PM.png)
+
+After loading the data into the tables, we decided to see the count(*) for each entity to see how many were plotted in each. There were 152 publishers, 152 books, and 161 authors. From this we were able to infer that for each book there can only be one publisher and that there were a couple cases that had more than one author. This does not mean that there is a one-to-one relationship between publisher and book it just states that a book can have only 1 publisher. The picture above shows how many distinct publishers and authors there were. Each book is distinct on its own. This was natural considering that our data parsing was going through a list of dictionaries of books.
+
