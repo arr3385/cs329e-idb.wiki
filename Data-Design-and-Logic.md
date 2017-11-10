@@ -1,0 +1,8 @@
+# Modeling the Data
+
+After parsing through the data, we developed a few insights towards what the data represents. Once the data is understood, it is possible to plot and map the relations. The method we used to relate our data was developing Entity Relationship diagrams. ER diagrams entails using relational algebra to uniquely label instances of an entity via a primary_key and point to other entities via a foreign_key. Below is a picture of our initial diagramming:
+
+![Initial ER Diagram](https://github.com/arr3385/cs329e-idb/blob/project3start/documentation/IMG_20171102_162026.jpg)
+
+The initial method was to separate each model as its own entity: Book, Author, Publisher. Generally speaking, books can only have one publisher but could have multiple authors. A publisher could have published many books and an author could have written many books. From these observations, publisher to book exhibits a one to many relationship and author to books exhibit a many to many relationship. Initially, we saw that books tend to point to authors and publishers so we considered treating books as a junction table between the other two entities. We decided to have the relationships modeled clearer and keep the relationships separate. Since an author could have worked with multiple publishers and a publisher could have helped multiple authors get their books published, we saw an opportunity to make a many to many relationship and normalize via a junction table since it is bad practice to have a column attribute have multiple entries. These observations are reflected in the diagram provided above.
+
