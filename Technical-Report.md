@@ -123,11 +123,11 @@ Open up the app.yaml file and copy this code:
     SQLALCHEMY_DATABASE_URI: >-
 
       postgresql+psycopg2://postgres:password@/idbcs329e?host=/cloudsql/cs329-184115:us-central1:idbcs329e 
-beta_settings:
+`beta_settings:`
 
     `cloud_sql_instances: cs329-184115:us-central1:idbcs329e`
 
-`https://cloud.google.com/appengine/docs/flexible/python/using-cloud-sql-postgres`
+https://cloud.google.com/appengine/docs/flexible/python/using-cloud-sql-postgres
 
 
 # Appendix
