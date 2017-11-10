@@ -121,8 +121,8 @@ Open up the app.yaml file and copy this code:
     # when configuring your Cloud SQL instance.
 
     SQLALCHEMY_DATABASE_URI: >-
-
-      postgresql+psycopg2://postgres:password@/idbcs329e?host=/cloudsql/cs329-184115:us-central1:idbcs329e 
+                            (user)  (password) (database name)           (database instance connection name)
+      postgresql+psycopg2://[postgres]:[password]@/[idbcs329e]?host=/cloudsql/[cs329-184115:us-central1:idbcs329e] 
 `beta_settings:`
 
     `cloud_sql_instances: cs329-184115:us-central1:idbcs329e`
