@@ -127,6 +127,10 @@ Open up the app.yaml file and copy this code:
 
     `cloud_sql_instances: cs329-184115:us-central1:idbcs329e`
 
+Once your app.yaml file has been updated, you will need to redeploy your application (see the deploying the application tutorial in this wiki.
+
+For a more detailed tutorial see below:
+
 https://cloud.google.com/appengine/docs/flexible/python/using-cloud-sql-postgres
 
 
