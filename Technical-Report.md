@@ -10,7 +10,7 @@ For the entirety of this project, we'll  be using the json file of books, corres
 
 ### Database Model
 
-
+[Click here to check out our database design and models](https://github.com/arr3385/cs329e-idb/wiki/Data-Design-and-Logic)
 
 # Tools
 
