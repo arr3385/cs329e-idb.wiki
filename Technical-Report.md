@@ -103,6 +103,13 @@ Select create and wait a few minutes for the instance to fire up
 
 ### Connecting the application to your GCP PostgresSQL database
 
+Now we need to create a user and a password.
+
+You can do this using Google's SDK, but in my opinion using there GUI is easier. Open up the instance details under the SQL tab. Under the instance menu create a user: Users> Create user account> {enter username and password}> create
+
+Now navigate to databases and create a database: Databases> Create database> {enter database name}> create
+
+Navigate to authorizations and create a new firewall rule: Authorizations> +Add Network> {enter name and use 0.0.0.0/0 for the network}> Done
 
 https://cloud.google.com/appengine/docs/flexible/python/using-cloud-sql-postgres
 
