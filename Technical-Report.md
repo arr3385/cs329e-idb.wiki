@@ -22,7 +22,7 @@ The front end presentation layer of the website was designed and implemented usi
 ## Front End
 
 ### HTML
-The project was a static website so it involves rendering html files. All browsers currently use the latest iteration of HTML5.
+The project was a static website so it involves rendering html files. All browsers currently use the latest iteration of HTML5. In phase 2 we updated the project to use dynamic html as opposed to the static html we used in phase 1.
 
 ### CSS
 
