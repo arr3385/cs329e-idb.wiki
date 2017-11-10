@@ -10,3 +10,6 @@ Here are some select * from SQL statements ran on each of the entities:
 ![select*from](https://github.com/arr3385/cs329e-idb/blob/project3start/documentation/Pasted%20image%20at%202017_11_07%2008_44%20PM.png)
 ![select*from2](https://github.com/arr3385/cs329e-idb/blob/project3start/documentation/Pasted%20image%20at%202017_11_07%2008_45%20PM.png)
 ![select*from3](https://github.com/arr3385/cs329e-idb/blob/project3start/documentation/Pasted%20image%20at%202017_11_07%2008_46%20PM.png)
+
+The SQL statements that were run to allow to make better insights and observations on the data. As it turns out there were quite a few instances of a few entities that had missing attributes which would result in a "None" in the table displays for our front end layer. 
+
