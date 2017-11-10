@@ -13,3 +13,6 @@ Here are some select * from SQL statements ran on each of the entities:
 
 The SQL statements that were run to allow to make better insights and observations on the data. As it turns out there were quite a few instances of a few entities that had missing attributes which would result in a "None" in the table displays for our front end layer. 
 
+![UTF8_encoding issue](https://github.com/arr3385/cs329e-idb/blob/project3start/documentation/Pasted%20image%20at%202017_11_08%2004_33%20PM.png)
+
+As you can see from above, there are some special characters that were involved. When working on a windows system, the default encoding for postgres was set to 'WIN1532'. To address this issue when testing locally, we were required to change the client encoding via #set client_encoding = 'UTF8';.
