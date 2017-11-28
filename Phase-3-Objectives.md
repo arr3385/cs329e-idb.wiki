@@ -1,3 +1,3 @@
-## Phase 3 Introduction
+# Phase 3 Introduction
 
 The aim of the final phase was to implement a search function on our website that links to working pages. This way, a user would not have to scroll through the list of models our website has, they could simply enter in the name of an author, publisher, or book and be directed to the desired page. We were also required to critique our website and discuss how we could have been more efficient in the design process. We also had to critique another groups website and present our thoughts on how they could have improved their website. We also created 10 user stories for our website.
