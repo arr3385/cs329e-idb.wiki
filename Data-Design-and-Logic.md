@@ -24,3 +24,12 @@ After loading the data into the tables, we decided to see the count(*) for each 
 ![usecases](https://github.com/arr3385/cs329e-idb/blob/project3start/documentation/IMG_20171108_185539.jpg)
 
 The picture above illustrates our mapping of the use cases. Within each entity there is a list view that displays each entry and a few of their attributes. When choosing to view a specific instance of an entity, it was forward the user to a detailed display page for that entity. From that entity, it should display the relations to two other entities. Consider an author for example; an author could have written several books and worked with several different publishers. This was the use case flow and logic that we decided to organize and implement our web application around. 
+
+## Duplicates in the Database
+In phase 2 of the project, we had an issue with implementing connection between the individual entity pages. In this case, we could not use the association table we had used because of duplicates in that table. We would get an inaccurate result when querying the database book, author, and publisher association table. This was because the database was populated with an algorithm that did not check if the book/author/publisher was already in their relative table. 
+
+In phase 3 of this project, we recognized this as a problem and decided to implement a cache for each of the authors and publishers. Using decorator functions that Dr. Fraij had the team implement during class. We used dictionaries to store names of the authors and publishers already seen and added to the database. 
+
+Another difference in the phase 3 database from phase 2 is a differing method of iterating through the book.json file. In phase 3, we used the unpacking dictionaries feature of Python 3 and PEP 448. When unpacking a dictionary of values, keyword arguments are matched with the string keys of the dictionary. Using this method, we were able to detect values that were previously unseen and not added to the models in phase 2. We found new values for the book model, which was the subtitle variable, and in the publisher model we found the founded value. These changes have been represented in the model.html from phase 2 to phase 3. 
+
+After getting the duplicates out of the author and publisher tables, the association table was now ready to be used to populate what books an author has worked on or what publishers an author is associated with or what books an author has written. This added a nice linkage between all the entity relationships in our website.
