@@ -26,9 +26,18 @@ The project was a static website so it involves rendering html files. All browse
 
 ### CSS
 
-### [Material Design Lite](https://getmdl.io/)
+#### [Material Design Lite](https://getmdl.io/)
 As an alternative to Bootstrap, we decided to follow Material Design philosophy and incorporate google's Material Design Lite stylesheets and links in our pages. There was a particular problem that we encountered dealing with producing a responsive web design. We used only the desktop grid layout and did not include phone or tablet layouts, so the website has only been optimized for desktop view. Because it wasn't a responsive web design, it is only optimal at the parameters of the machine in which the html files were developed. The optimal view for the website is 1920x1080 resolution at 16:9 aspect ratio. The zoom of the browser should also be left at 100%
 
+### JavaScript
+
+#### [jQuery](https://jquery.com/)
+We used the jQuery library to enhance our search feature on the front page of the website. We implemented their autocomplete search feature on the nav bar on the splash page. We used the .ajax function to call our backend and to populate a JSON file with all the possible book titles, author names, and publisher names. From this JSON data file we render a list of links and run each value through a highlighting function. 
+
+This highlighting function searches through a value (a name or title) and tries to find what the user has inputed in this text. If it is successful then assigns a "highlight" attribute to that node in the value. 
+
+#### [DataTables](https://datatables.net/)
+Data tables were implemented to display each of the model entities. The data tables function calls the backend and it returns a JSON response that it uses to populate the tables. The columnDefs option was used in the data table function to detail the column names and specify any options for each individual column. For example, we did not want the description to display on the entity page because it caused a nightmare for making it look nice. Also long URLs were not very attractive either, so they were converted into links.
 
 ## Back End
 
